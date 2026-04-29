@@ -25,3 +25,26 @@ elif spm2 == "ja":
     print ("du liker basketball")
 elif spm3 == "ja":
     print ("du liker håndball")
+
+
+
+for i in range (1, 10): 
+    print ("runde", i)
+
+import random 
+tall = random.randint(1, 100)
+forsøk = 0 
+
+while True:
+    gjett = input("Gjett et tall mellom 1 og 100 : ")
+    forsøk = forsøk + 1
+
+if gjett <  tall: 
+    print ("høyere!")
+elif gjett > tall: 
+    print ("lavere!")
+else: 
+    print ("riktig!")
+
+
+
