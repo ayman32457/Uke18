@@ -48,3 +48,18 @@ else:
 
 
 
+def vis_resultat(forsok):
+    print("riktig!")
+    print("du brukte", forsok, "forsøk")
+
+
+
+def main():
+    start_spill()
+    forsok = gjet_tall()
+    vis_resultat(forsok)
+
+
+main()
+
+
